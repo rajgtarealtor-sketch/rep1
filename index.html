@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brampton First-Time Home Buyers | RE/MAX</title>
+  <meta name="description" content="Get expert help for first-time home buyers in Brampton. Learn mortgage basics, down payment options, and book a free consultation with a RE/MAX agent." />
+  <meta name="keywords" content="Brampton first-time home buyers, RE/MAX Brampton, buy your first home in Brampton, Brampton real estate" />
+  <style>
+    :root {
+      --remax-red: #e31837;
+      --remax-blue: #003da5;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --bg: #f9fafb;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.5;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--remax-blue), #1e40af 58%, var(--remax-red));
+      color: var(--white);
+      padding: 1rem 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand h2 {
+      margin: 0;
+      letter-spacing: 0.5px;
+      font-size: 1.15rem;
+    }
+
+    .badge {
+      background: var(--white);
+      color: var(--remax-blue);
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 1.5rem;
+      align-items: center;
+      padding: 2.2rem 0;
+    }
+
+    .hero-card {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 1.4rem;
+      box-shadow: 0 12px 28px rgba(31, 41, 55, 0.09);
+    }
+
+    h1 {
+      margin: 0 0 0.65rem;
+      font-size: clamp(1.7rem, 4vw, 2.6rem);
+      line-height: 1.2;
+      color: var(--white);
+    }
+
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.5rem;
+      color: var(--remax-blue);
+    }
+
+    h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.1rem;
+      color: var(--remax-blue);
+    }
+
+    p { margin: 0 0 1rem; }
+
+    .lead {
+      color: #dbeafe;
+      margin-bottom: 1.2rem;
+      max-width: 56ch;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: var(--remax-red);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 0.8rem 1.2rem;
+      border-radius: 10px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .cta-btn:hover,
+    .cta-btn:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(227, 24, 55, 0.25);
+    }
+
+    ul {
+      padding-left: 1.15rem;
+      margin-top: 0;
+      margin-bottom: 1rem;
+    }
+
+    form {
+      display: grid;
+      gap: 0.7rem;
+    }
+
+    label {
+      display: grid;
+      gap: 0.3rem;
+      font-weight: 600;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 0.65rem 0.7rem;
+      font: inherit;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: 3px solid #bfdbfe;
+      border-color: var(--remax-blue);
+    }
+
+    .submit {
+      border: 0;
+      background: var(--remax-blue);
+      color: var(--white);
+      font-weight: 700;
+      border-radius: 8px;
+      padding: 0.78rem 1rem;
+      cursor: pointer;
+    }
+
+    .benefits {
+      padding: 0 0 2.2rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+
+    .feature {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 1rem;
+      box-shadow: 0 8px 18px rgba(15, 23, 42, 0.06);
+    }
+
+    .muted { color: var(--muted); }
+
+    footer {
+      background: #0f172a;
+      color: #e5e7eb;
+      padding: 1rem 0;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero,
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 1.4rem;
+      }
+
+      h1 {
+        font-size: clamp(1.5rem, 7vw, 2rem);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container brand" aria-label="RE/MAX Brampton branding">
+      <h2>RE/MAX • Brampton First-Time Buyer Team</h2>
+      <span class="badge">Trusted Local Experts</span>
+    </div>
+
+    <div class="container hero">
+      <section>
+        <h1>First-Time Home Buyers in Brampton: Buy Smart, Buy Confidently</h1>
+        <p class="lead">We guide you through every step—from mortgage pre-approval to keys in hand—so you can secure the right home in Brampton without the stress.</p>
+        <a class="cta-btn" href="#lead-form">Book Your Free Buyer Strategy Call</a>
+      </section>
+
+      <aside class="hero-card" id="lead-form">
+        <h2>Get Your Free Buyer Starter Plan</h2>
+        <p class="muted">Tell us where you are in your journey and we will send a personalized first-time buyer roadmap.</p>
+
+        <form action="#" method="post">
+          <label for="name">Full Name
+            <input id="name" name="name" type="text" required />
+          </label>
+
+          <label for="email">Email Address
+            <input id="email" name="email" type="email" required />
+          </label>
+
+          <label for="phone">Phone Number
+            <input id="phone" name="phone" type="tel" required />
+          </label>
+
+          <label for="timeline">Buying Timeline
+            <select id="timeline" name="timeline" required>
+              <option value="">Select one</option>
+              <option>0–3 months</option>
+              <option>3–6 months</option>
+              <option>6–12 months</option>
+            </select>
+          </label>
+
+          <label for="budget">Estimated Budget (CAD)
+            <input id="budget" name="budget" type="text" placeholder="$500,000 - $700,000" />
+          </label>
+
+          <button class="submit" type="submit">Send My Buyer Plan</button>
+        </form>
+      </aside>
+    </div>
+  </header>
+
+  <main class="benefits container">
+    <section>
+      <h2>Why First-Time Buyers Choose Our Brampton RE/MAX Team</h2>
+      <div class="grid">
+        <article class="feature">
+          <h3>Local Neighbourhood Guidance</h3>
+          <p>Discover family-friendly communities, commute-friendly pockets, and schools that fit your goals.</p>
+        </article>
+        <article class="feature">
+          <h3>Step-by-Step Financing Support</h3>
+          <p>Understand down payment options, closing costs, and pre-approval requirements before you make an offer.</p>
+        </article>
+        <article class="feature">
+          <h3>Negotiation That Protects You</h3>
+          <p>Get expert offer strategy, market insights, and professional representation to maximize value.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 RE/MAX Brampton First-Time Buyer Team • Serving Brampton and the Greater Toronto Area.</p>
+    </div>
+  </footer>
+</body>
+</html>
